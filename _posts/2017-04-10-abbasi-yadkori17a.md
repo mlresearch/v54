@@ -18,6 +18,7 @@ lastpage: 895
 page: 888-895
 order: 888
 cycles: false
+bibtex_author: Abbasi-Yadkori, Yasin and Bartlett, Peter and Gabillon, Victor and Malek, Alan
 author:
 - given: Yasin
   family: Abbasi-Yadkori

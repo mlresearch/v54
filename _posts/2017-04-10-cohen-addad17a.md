@@ -22,6 +22,7 @@ lastpage: 420
 page: 412-420
 order: 412
 cycles: false
+bibtex_author: Cohen-Addad, Vincent and Kanade, Varun
 author:
 - given: Vincent
   family: Cohen-Addad

@@ -21,6 +21,7 @@ lastpage: 517
 page: 509-517
 order: 509
 cycles: false
+bibtex_author: Vanhaesebrouck, Paul and Bellet, Aur{\'{e}}lien and Tommasi, Marc
 author:
 - given: Paul
   family: Vanhaesebrouck

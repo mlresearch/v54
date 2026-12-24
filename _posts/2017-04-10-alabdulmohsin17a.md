@@ -31,6 +31,7 @@ lastpage: 100
 page: 92-100
 order: 92
 cycles: false
+bibtex_author: Alabdulmohsin, Ibrahim
 author:
 - given: Ibrahim
   family: Alabdulmohsin

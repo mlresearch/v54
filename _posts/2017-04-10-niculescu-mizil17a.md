@@ -23,6 +23,7 @@ lastpage: 1457
 page: 1448-1457
 order: 1448
 cycles: false
+bibtex_author: Niculescu-Mizil, Alexandru and Abbasnejad, Ehsan
 author:
 - given: Alexandru
   family: Niculescu-Mizil

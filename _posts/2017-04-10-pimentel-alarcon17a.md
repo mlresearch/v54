@@ -23,6 +23,7 @@ lastpage: 352
 page: 344-352
 order: 344
 cycles: false
+bibtex_author: Pimentel-Alarcon, Daniel and Nowak, Robert
 author:
 - given: Daniel
   family: Pimentel-Alarcon

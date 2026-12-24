@@ -26,6 +26,7 @@ lastpage: 1429
 page: 1421-1429
 order: 1421
 cycles: false
+bibtex_author: Calandriello, Daniele and Lazaric, Alessandro and Valko, Michal
 author:
 - given: Daniele
   family: Calandriello

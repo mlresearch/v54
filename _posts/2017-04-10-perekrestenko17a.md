@@ -19,6 +19,7 @@ lastpage: 877
 page: 869-877
 order: 869
 cycles: false
+bibtex_author: Perekrestenko, Dmytro and Cevher, Volkan and Jaggi, Martin
 author:
 - given: Dmytro
   family: Perekrestenko
